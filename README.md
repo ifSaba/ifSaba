@@ -13,7 +13,7 @@ I work on machine-learning models and web tools for cardiotoxicity risk, looking
 
 - [**SelectPocket**](https://github.com/ifSaba/selectpocket): Comparative binding-site analysis across homologous proteins
 
-- - [**bioactfetch**](https://github.com/ifSaba/bioactfetch): Retrieve bioactivity measurements from ChEMBL and BindingDB, standardise them, compute RDKit descriptors, label them for classification
+- [**bioactfetch**](https://github.com/ifSaba/bioactfetch): Retrieve bioactivity measurements from ChEMBL and BindingDB, standardise them, compute RDKit descriptors, label them for classification
 
 - [**missense_mutations**](https://github.com/ifSaba/missense_mutations): benchmarking 40 missense pathogenicity predictors on cardiomyopathy genes (reproducibility repo for the paper, currently private)
 
